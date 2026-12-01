@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="bgMono" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050505"/>
+      <stop offset="100%" stop-color="#0C0C0C"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(480 80) scale(420 180)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="600" rx="20" fill="url(#bgMono)"/>
+  <rect width="960" height="600" rx="20" fill="url(#topGlow)"/>
+
+  <!-- Window Frame -->
+  <rect x="24" y="24" width="912" height="552" rx="16" fill="#0B0B0B" stroke="#292929" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <rect x="24" y="24" width="912" height="52" rx="16" fill="#121212"/>
+  <line x1="24" y1="76" x2="936" y2="76" stroke="#292929" stroke-width="1"/>
+  <circle cx="58" cy="50" r="5" fill="#525252"/>
+  <circle cx="78" cy="50" r="5" fill="#737373"/>
+  <circle cx="98" cy="50" r="5" fill="#D4D4D4"/>
+  <rect x="330" y="37" width="300" height="26" rx="13" fill="#080808" stroke="#292929"/>
+  <text x="480" y="54" text-anchor="middle" fill="#BDBDBD" font-family="sans-serif" font-size="11" letter-spacing="2">MISTRO // SMART HOME PLATFORM</text>
+
+  <!-- Sidebar -->
+  <rect x="44" y="96" width="188" height="460" rx="12" fill="#101010" stroke="#292929"/>
+  <rect x="64" y="118" width="34" height="34" rx="8" fill="#FFFFFF"/>
+  <text x="81" y="141" text-anchor="middle" fill="#020202" font-family="sans-serif" font-weight="700" font-size="16">M</text>
+  <text x="110" y="133" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="14">MISTRO</text>
+  <text x="110" y="149" fill="#8E8E8E" font-family="sans-serif" font-size="10">Home Service Hub</text>
+
+  <!-- Sidebar Nav Items -->
+  <rect x="60" y="176" width="156" height="36" rx="8" fill="#1B1B1B" stroke="#FFFFFF" stroke-opacity="0.35"/>
+  <text x="78" y="198" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="600">Service Browse</text>
+  <text x="78" y="238" fill="#9A9A9A" font-family="sans-serif" font-size="12">Booking &amp; Schedule</text>
+  <text x="78" y="274" fill="#9A9A9A" font-family="sans-serif" font-size="12">Live Job Tracking</text>
+  <text x="78" y="310" fill="#9A9A9A" font-family="sans-serif" font-size="12">Earnings Dashboard</text>
+  <text x="78" y="346" fill="#9A9A9A" font-family="sans-serif" font-size="12">Verified Pros</text>
+  <text x="78" y="382" fill="#9A9A9A" font-family="sans-serif" font-size="12">User Messages</text>
+
+  <!-- Bottom Verified Pill -->
+  <rect x="60" y="486" width="156" height="52" rx="10" fill="#080808" stroke="#292929"/>
+  <circle cx="78" cy="505" r="4" fill="#FFFFFF"/>
+  <text x="90" y="509" fill="#F5F5F5" font-family="sans-serif" font-size="11" font-weight="600">Verified Workflow</text>
+  <text x="76" y="526" fill="#8E8E8E" font-family="sans-serif" font-size="10">Mobile-First Interface</text>
+
+  <!-- Main Banner -->
+  <rect x="252" y="96" width="664" height="126" rx="14" fill="#101010" stroke="#292929"/>
+  <text x="278" y="130" fill="#BDBDBD" font-family="sans-serif" font-size="10" letter-spacing="2" font-weight="600">HOMEOWNER &amp; PROFESSIONAL HUB</text>
+  <text x="278" y="162" fill="#FFFFFF" font-family="sans-serif" font-size="22" font-weight="700">Book Verified Home Specialists</text>
+  <text x="278" y="190" fill="#9A9A9A" font-family="sans-serif" font-size="12">Service discovery, smart scheduling, job tracking &amp; earnings management</text>
+  <rect x="752" y="138" width="140" height="40" rx="20" fill="#FFFFFF"/>
+  <text x="822" y="162" text-anchor="middle" fill="#020202" font-family="sans-serif" font-size="12" font-weight="700">Book Service</text>
+
+  <!-- 3 Feature Cards Row -->
+  <rect x="252" y="242" width="208" height="142" rx="12" fill="#101010" stroke="#292929"/>
+  <circle cx="284" cy="274" r="13" fill="#1A1A1A" stroke="#444444"/>
+  <circle cx="284" cy="274" r="4" fill="#FFFFFF"/>
+  <text x="272" y="314" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="600">Job Tracking</text>
+  <text x="272" y="335" fill="#9A9A9A" font-family="sans-serif" font-size="11">Real-time status steps</text>
+  <rect x="272" y="352" width="164" height="7" rx="3.5" fill="#1F1F1F"/>
+  <rect x="272" y="352" width="118" height="7" rx="3.5" fill="#FFFFFF"/>
+
+  <rect x="480" y="242" width="208" height="142" rx="12" fill="#101010" stroke="#292929"/>
+  <circle cx="512" cy="274" r="13" fill="#1A1A1A" stroke="#444444"/>
+  <circle cx="512" cy="274" r="4" fill="#D4D4D4"/>
+  <text x="500" y="314" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="600">Earnings Hub</text>
+  <text x="500" y="335" fill="#9A9A9A" font-family="sans-serif" font-size="11">Transparent payout log</text>
+  <path d="M500 364 L534 354 L568 360 L602 344 L636 350 L664 336" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="708" y="242" width="208" height="142" rx="12" fill="#101010" stroke="#292929"/>
+  <circle cx="740" cy="274" r="13" fill="#1A1A1A" stroke="#444444"/>
+  <circle cx="740" cy="274" r="4" fill="#FFFFFF"/>
+  <text x="728" y="314" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="600">Pro Profiles</text>
+  <text x="728" y="335" fill="#9A9A9A" font-family="sans-serif" font-size="11">Verified identity &amp; chat</text>
+  <rect x="728" y="348" width="76" height="20" rx="10" fill="#1B1B1B" stroke="#FFFFFF" stroke-opacity="0.35"/>
+  <text x="766" y="362" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="10" font-weight="600">Verified</text>
+
+  <!-- Bottom Workflow Module -->
+  <rect x="252" y="404" width="664" height="152" rx="14" fill="#101010" stroke="#292929"/>
+  <text x="278" y="438" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="600">Service Workflow &amp; User Communication</text>
+  <rect x="278" y="458" width="194" height="74" rx="10" fill="#080808" stroke="#292929"/>
+  <text x="294" y="484" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="600">01. Select Service</text>
+  <text x="294" y="506" fill="#9A9A9A" font-family="sans-serif" font-size="10">Browse &amp; compare pros</text>
+
+  <rect x="488" y="458" width="194" height="74" rx="10" fill="#080808" stroke="#292929"/>
+  <text x="504" y="484" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="600">02. Schedule Slot</text>
+  <text x="504" y="506" fill="#9A9A9A" font-family="sans-serif" font-size="10">Confirm date &amp; details</text>
+
+  <rect x="698" y="458" width="194" height="74" rx="10" fill="#080808" stroke="#292929"/>
+  <text x="714" y="484" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="600">03. Track &amp; Pay</text>
+  <text x="714" y="506" fill="#9A9A9A" font-family="sans-serif" font-size="10">Live job status &amp; payout</text>
+</svg>

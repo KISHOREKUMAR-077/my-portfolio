@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#020202" />
+  <meta
+    name="description"
+    content="Kishore Kumar S — Aspiring Full Stack Developer and UI/UX Designer. Monochrome futuristic personal portfolio showcasing education, skills, internship experience, certifications, and the Mistro Smart Home Service Platform."
+  />
+  <title>Kishore Kumar S | Aspiring Full Stack Developer</title>
+
+  <!-- Modern Sans-Serif Typography: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Monochrome Particle Layer -->
+  <div class="ambient-stage" aria-hidden="true">
+    <canvas id="particle-canvas" class="particle-canvas"></canvas>
+    <div class="ambient-vignette"></div>
+  </div>
+
+  <!-- Minimal Sticky Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <nav class="site-nav container" aria-label="Primary Navigation">
+      <a href="#home" class="nav-logo" aria-label="Kishore Kumar S Home">
+        KISHORE<span class="nav-logo-dot">.K</span>
+      </a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+        <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        <li>
+          <a
+            href="Resume.pdf"
+            download="Kishore_Kumar_S_Resume.pdf"
+            class="nav-resume-btn"
+          >
+            Download Resume
+          </a>
+        </li>
+      </ul>
+
+      <button
+        type="button"
+        id="hamburger-btn"
+        class="hamburger-btn"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+    <aside class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+      <div class="mobile-drawer-head">
+        <span class="nav-logo">KISHORE<span class="nav-logo-dot">.K</span></span>
+        <button type="button" id="mobile-close-btn" class="icon-btn" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="mobile-nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#certifications" class="mobile-nav-link" data-section="certifications">Certifications</a></li>
+        <li><a href="#achievements" class="mobile-nav-link" data-section="achievements">Achievements</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="mobile-drawer-actions">
+        <a href="Resume.pdf" download="Kishore_Kumar_S_Resume.pdf" class="btn btn-primary btn-full">
+          Download Resume
+        </a>
+        <div class="mobile-drawer-meta">
+          <a href="mailto:k44316021@gmail.com">k44316021@gmail.com</a>
+          <a href="tel:+916382631770">+91 6382631770</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section" aria-label="Hero Introduction">
+      <!-- Subtle Flowing Silver-White Energy Waves Inspired by Reference -->
+      <svg class="hero-light-waves" viewBox="0 0 1440 720" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path
+          d="M-60 440 C 260 320, 540 530, 880 390 C 1140 280, 1290 360, 1500 280"
+          stroke="url(#waveGrad1)"
+          stroke-width="1.2"
+        />
+        <path
+          d="M-40 475 C 290 355, 570 555, 900 418 C 1150 310, 1300 385, 1500 315"
+          stroke="url(#waveGrad2)"
+          stroke-width="0.9"
+        />
+        <path
+          d="M420 510 C 660 420, 880 480, 1140 375 C 1280 320, 1380 345, 1500 295"
+          stroke="url(#waveGrad3)"
+          stroke-width="0.7"
+        />
+        <defs>
+          <linearGradient id="waveGrad1" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+            <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.18" />
+            <stop offset="85%" stop-color="#FFFFFF" stop-opacity="0.32" />
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+          </linearGradient>
+          <linearGradient id="waveGrad2" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+            <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.12" />
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+          </linearGradient>
+          <linearGradient id="waveGrad3" x1="420" y1="0" x2="1500" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+            <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.16" />
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div class="container hero-container">
+        <div class="hero-grid">
+          <!-- Left Side: Personal Introduction -->
+          <div class="hero-content">
+            <div class="availability-badge hero-animate" style="--delay: 0.05s">
+              <span class="availability-dot" aria-hidden="true"></span>
+              <span>Available for Opportunities</span>
+            </div>
+
+            <h1 class="hero-heading hero-animate" style="--delay: 0.14s">
+              <span class="hero-greeting">Hello, I'm</span>
+              <span class="hero-name">Kishore Kumar S.</span>
+            </h1>
+
+            <p class="hero-role hero-animate" style="--delay: 0.22s">
+              Aspiring Full Stack Developer
+            </p>
+
+            <p class="hero-description hero-animate" style="--delay: 0.3s">
+              Turning ideas into innovative and user-friendly digital experiences through modern web technologies.
+            </p>
+
+            <div class="hero-cta hero-animate" style="--delay: 0.38s">
+              <a href="#projects" class="btn btn-primary">
+                <span>Explore My Projects</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+
+              <a href="Resume.pdf" download="Kishore_Kumar_S_Resume.pdf" class="btn btn-secondary">
+                <span>Download Resume</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="hero-socials hero-animate" style="--delay: 0.46s" aria-label="Social Links">
+              <a
+                href="#github-profile"
+                id="hero-github-link"
+                class="social-icon-link"
+                aria-label="GitHub Profile"
+                title="GitHub"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                </svg>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/kishore-kumar-s-835213330"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-link"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14Zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75ZM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68Zm1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
+              </a>
+
+              <a
+                href="mailto:k44316021@gmail.com"
+                class="social-icon-link"
+                aria-label="Send Email to k44316021@gmail.com"
+                title="Email"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                  <path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Side: Exact Uploaded Particle-Human Portrait (Transparent & Mirrored) -->
+          <div class="hero-visual">
+            <div class="portrait-stage" id="portrait-stage">
+              <div class="portrait-aura" aria-hidden="true"></div>
+              <canvas id="portrait-particles" class="portrait-particles" aria-hidden="true"></canvas>
+              <img
+                src="assets/particle-portrait.png"
+                alt="Kishore Kumar S futuristic white particle portrait facing left"
+                class="hero-particle-portrait"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Bottom Statistics Panel -->
+        <div class="hero-stats-bar hero-animate" style="--delay: 0.54s" aria-label="Key Academic and Experience Statistics">
+          <div class="hero-stat-item">
+            <span class="hero-stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 3 2 8l10 5 10-5-10-5Z" stroke-linejoin="round" />
+                <path d="M6 10.5V16c0 1.66 2.69 3 6 3s6-1.34 6-3v-5.5" stroke-linecap="round" />
+              </svg>
+            </span>
+            <div>
+              <span class="hero-stat-label">CGPA</span>
+              <strong class="hero-stat-value">7.68</strong>
+            </div>
+          </div>
+
+          <div class="hero-stat-divider" aria-hidden="true"></div>
+
+          <div class="hero-stat-item">
+            <span class="hero-stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="7" width="18" height="13" rx="2" />
+                <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+              </svg>
+            </span>
+            <div>
+              <span class="hero-stat-label">Internship</span>
+              <strong class="hero-stat-value">01</strong>
+            </div>
+          </div>
+
+          <div class="hero-stat-divider" aria-hidden="true"></div>
+
+          <div class="hero-stat-item">
+            <span class="hero-stat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="m8 10 3 2.5L8 15M13 15h3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <div>
+              <span class="hero-stat-label">Projects</span>
+              <strong class="hero-stat-value">01</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="section section-alt" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Get to Know Me</p>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-copy-col">
+            <article class="card about-card reveal">
+              <span class="card-tag">PROFESSIONAL SUMMARY</span>
+              <p class="about-lead">
+                I am a third-year B.Tech Computer Science and Business Systems student at Sri Sairam Engineering College, Chennai, with hands-on experience in frontend development and UI/UX design.
+              </p>
+              <p class="about-body">
+                I enjoy combining structured programming with thoughtful visual design to build responsive, mobile-first digital experiences that solve real-world problems cleanly and intuitively.
+              </p>
+            </article>
+
+            <article class="card about-card reveal">
+              <span class="card-tag">CAREER OBJECTIVE</span>
+              <p class="about-body">
+                Seeking software development opportunities to apply my skills in frontend engineering and UI/UX design, learn new technologies quickly, and contribute effectively to real-world products.
+              </p>
+            </article>
+
+            <div class="about-highlights-grid reveal">
+              <div class="mini-card">
+                <h3>Technical Interests</h3>
+                <p>Frontend development, UI/UX design, interactive prototyping, and modern web architecture.</p>
+              </div>
+              <div class="mini-card">
+                <h3>Personal Strengths</h3>
+                <p>Problem-solving, clear documentation, adaptability, and quick learning in team environments.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visual-col reveal">
+            <div class="card about-visual-card">
+              <img
+                src="assets/dev-workspace.svg"
+                alt="Monochrome UI/UX prototyping and frontend development architecture diagram"
+                class="about-workspace-img"
+                loading="lazy"
+              />
+              <div class="about-visual-caption">
+                <div>
+                  <span class="caption-label">CURRENTLY PURSUING</span>
+                  <strong>B.Tech CSBS · 2024–2028</strong>
+                </div>
+                <span class="caption-pill">Chennai / Thiruvannamalai</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Academic Background</p>
+          <h2 id="education-heading" class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline" id="education-timeline">
+          <div class="timeline-rail" aria-hidden="true">
+            <div class="timeline-rail-glow" id="timeline-rail-glow"></div>
+          </div>
+
+          <article class="timeline-entry reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-marker-core"></span>
+            </div>
+
+            <div class="card timeline-card">
+              <div class="timeline-card-top">
+                <span class="meta-badge">2024 – 2028</span>
+                <span class="cgpa-pill">CGPA: 7.68</span>
+              </div>
+              <h3 class="timeline-degree">B.Tech Computer Science and Business Systems</h3>
+              <p class="timeline-institution">Sri Sairam Engineering College, Chennai</p>
+              <p class="timeline-summary">
+                Pursuing undergraduate studies combining core computer science foundations, software engineering principles, and business systems thinking.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section section-alt" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Core Capabilities</p>
+          <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+        </div>
+
+        <div class="skills-filters reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-filter="programming" role="tab" aria-selected="false">Programming Languages</button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Development</button>
+          <button type="button" class="filter-btn" data-filter="design" role="tab" aria-selected="false">UI/UX and Design</button>
+          <button type="button" class="filter-btn" data-filter="creative" role="tab" aria-selected="false">Creative Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="card skill-card reveal" data-category="programming">
+            <div class="skill-card-head">
+              <span class="skill-category-tag">Programming Languages</span>
+              <span class="skill-index">01</span>
+            </div>
+            <h3 class="skill-name">C</h3>
+            <p class="skill-desc">Foundational structured programming and algorithmic problem-solving basics.</p>
+          </article>
+
+          <article class="card skill-card reveal" data-category="programming">
+            <div class="skill-card-head">
+              <span class="skill-category-tag">Programming Languages</span>
+              <span class="skill-index">02</span>
+            </div>
+            <h3 class="skill-name">Python</h3>
+            <p class="skill-desc">Core programming fundamentals, scripting basics, and computational thinking.</p>
+          </article>
+
+          <article class="card skill-card reveal" data-category="web">
+            <div class="skill-card-head">
+              <span class="skill-category-tag">Web Development</span>
+              <span class="skill-index">03</span>
+            </div>
+            <h3 class="skill-name">HTML</h3>
+            <p class="skill-desc">Semantic HTML5 document architecture, accessible forms, and clean markup.</p>
+          </article>
+
+          <article class="card skill-card reveal" data-category="web">
+            <div class="skill-card-head">
+              <span class="skill-category-tag">Web Development</span>
+              <span class="skill-index">04</span>
+            </div>
+            <h3 class="skill-name">CSS</h3>
+            <p class="skill-desc">Responsive CSS3 layouts using Grid, Flexbox, media queries, and refined styling.</p>
+          </article>
+
+          <article class="card skill-card reveal" data-category="web">
+            <div class="skill-card-head">
+              <span class="skill-category-tag">Web Development</span>
+              <span class="skill-index">05</span>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc">Vanilla JavaScript DOM manipulation, interactive components, and client-side validation.</p>
+          </article>
+
+          <article class="card skill-card reveal" data-category="design">
+            <div class="skill-card-head">
+              <span class="skill-category-tag">UI/UX and Design</span>
+              <span class="skill-index">06</span>
+            </div>
+            <h3 class="skill-name">UI/UX Design</h3>
+            <p class="skill-desc">User-centered interface systems, visual hierarchy, and intuitive mobile-first flows.</p>
+          </article>
+
+          <article class="card skill-card reveal" data-category="design">
+            <div class="skill-card-head">
+              <span class="skill-category-tag">UI/UX and Design</span>
+              <span class="skill-index">07</span>
+            </div>
+            <h3 class="skill-name">Prototyping</h3>
+            <p class="skill-desc">Translating product concepts into structured wireframes and interactive mockups.</p>
+          </article>
+
+          <article class="card skill-card reveal" data-category="creative">
+            <div class="skill-card-head">
+              <span class="skill-category-tag">Creative Tools</span>
+              <span class="skill-index">08</span>
+            </div>
+            <h3 class="skill-name">Canva</h3>
+            <p class="skill-desc">Designing cohesive UI mockups, visual systems, and digital presentation assets.</p>
+          </article>
+
+          <article class="card skill-card reveal" data-category="creative">
+            <div class="skill-card-head">
+              <span class="skill-category-tag">Creative Tools</span>
+              <span class="skill-index">09</span>
+            </div>
+            <h3 class="skill-name">Video Editing</h3>
+            <p class="skill-desc">Visual pacing, editing, and storytelling for digital media and product showcases.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERNSHIP EXPERIENCE SECTION -->
+    <section id="internship" class="section" aria-labelledby="internship-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Industry Exposure</p>
+          <h2 id="internship-heading" class="section-title">Internship Experience</h2>
+        </div>
+
+        <article class="card experience-card reveal">
+          <div class="experience-header">
+            <div>
+              <span class="card-tag">SOFTWARE DEVELOPMENT INTERNSHIP</span>
+              <h3 class="experience-role">Software Development Intern</h3>
+              <p class="experience-company">Agaram InfoTech Pvt. Ltd., Chennai</p>
+            </div>
+            <div class="experience-meta">
+              <span class="meta-badge">June 1 – June 15, 2026</span>
+              <span class="status-pill">Completion Certificate Earned</span>
+            </div>
+          </div>
+
+          <ul class="experience-list">
+            <li>Completed a two-week software development internship in a professional IT environment.</li>
+            <li>Picked up new concepts quickly and applied them to the tasks assigned by the team.</li>
+            <li>Delivered all assigned tasks on time and received an Internship Completion Certificate from the company.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. PROJECT SHOWCASE SECTION -->
+    <section id="projects" class="section section-alt" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Featured Work</p>
+          <h2 id="projects-heading" class="section-title">Project Showcase</h2>
+        </div>
+
+        <article class="card project-card reveal">
+          <div class="project-grid">
+            <!-- Project Preview -->
+            <div class="project-media-col">
+              <div class="project-preview-wrap">
+                <img
+                  src="assets/mistro-preview.svg"
+                  alt="Mistro Smart Home Service Platform monochrome interface preview"
+                  class="project-preview-img"
+                />
+              </div>
+
+              <div class="project-module-bar" role="tablist" aria-label="Mistro feature modules">
+                <button type="button" class="module-btn active" data-module="browsing" role="tab" aria-selected="true">Browsing</button>
+                <button type="button" class="module-btn" data-module="booking" role="tab" aria-selected="false">Scheduling</button>
+                <button type="button" class="module-btn" data-module="tracking" role="tab" aria-selected="false">Job Tracking</button>
+                <button type="button" class="module-btn" data-module="earnings" role="tab" aria-selected="false">Earnings</button>
+              </div>
+
+              <div class="project-module-info" aria-live="polite">
+                <span class="module-info-kicker" id="mistro-module-kicker">MODULE 01 // SERVICE BROWSING</span>
+                <strong class="module-info-title" id="mistro-module-title">Service Browsing &amp; Verified Pros</strong>
+                <p class="module-info-desc" id="mistro-module-desc">
+                  Responsive, mobile-first interface connecting homeowners with verified service professionals.
+                </p>
+              </div>
+            </div>
+
+            <!-- Project Details -->
+            <div class="project-details-col">
+              <div class="project-badges">
+                <span class="card-tag">ACADEMIC PROJECT</span>
+                <span class="meta-badge">Frontend Developer and UI/UX Designer</span>
+              </div>
+
+              <h3 class="project-title">MISTRO — SMART HOME SERVICE PLATFORM</h3>
+
+              <p class="project-desc">
+                Built a responsive, mobile-first platform that connects homeowners with verified service professionals, featuring core frontend workflows for service discovery, booking, job tracking, and earnings management.
+              </p>
+
+              <div class="project-block">
+                <h4 class="project-subheading">Key Features</h4>
+                <ul class="project-features-list">
+                  <li>Responsive, mobile-first interface connecting homeowners with verified professionals</li>
+                  <li>Core HTML, CSS, and JavaScript workflows for service browsing, booking, and scheduling</li>
+                  <li>Interactive dashboards for job tracking, earnings management, and user communication</li>
+                  <li>Consistent UI mockups and prototypes designed in Canva</li>
+                  <li>Integrated professional profiles and secure user workflows</li>
+                </ul>
+              </div>
+
+              <div class="project-block">
+                <h4 class="project-subheading">Technologies</h4>
+                <div class="tech-list">
+                  <span class="tech-pill">HTML</span>
+                  <span class="tech-pill">CSS</span>
+                  <span class="tech-pill">JavaScript</span>
+                  <span class="tech-pill">Canva</span>
+                </div>
+              </div>
+
+              <div class="project-actions">
+                <a href="#mistro-github" id="mistro-github-btn" class="btn btn-secondary">
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+
+                <button type="button" id="mistro-demo-btn" class="btn btn-primary">
+                  <span>Live Demo</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17 17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATIONS SECTION -->
+    <section id="certifications" class="section" aria-labelledby="certifications-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Verified Credentials</p>
+          <h2 id="certifications-heading" class="section-title">Certifications</h2>
+        </div>
+
+        <div class="cert-gallery">
+          <article class="card cert-card reveal">
+            <div class="cert-thumb-wrap">
+              <img src="assets/cert-nptel-python.svg" alt="NPTEL Joy of Computing Using Python certificate preview" class="cert-thumb" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">NPTEL</span>
+              <h3 class="cert-title">Joy of Computing Using Python</h3>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm view-cert-btn"
+                data-cert-title="Joy of Computing Using Python"
+                data-cert-issuer="NPTEL"
+                data-cert-img="assets/cert-nptel-python.svg"
+              >
+                View Certificate
+              </button>
+            </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <div class="cert-thumb-wrap">
+              <img src="assets/cert-nptel-iot.svg" alt="NPTEL Introduction to Internet of Things certificate preview" class="cert-thumb" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">NPTEL</span>
+              <h3 class="cert-title">Introduction to Internet of Things</h3>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm view-cert-btn"
+                data-cert-title="Introduction to Internet of Things"
+                data-cert-issuer="NPTEL"
+                data-cert-img="assets/cert-nptel-iot.svg"
+              >
+                View Certificate
+              </button>
+            </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <div class="cert-thumb-wrap">
+              <img src="assets/cert-cisco-ai.svg" alt="Cisco Introduction to Modern AI certificate preview" class="cert-thumb" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Cisco</span>
+              <h3 class="cert-title">Introduction to Modern AI</h3>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm view-cert-btn"
+                data-cert-title="Introduction to Modern AI"
+                data-cert-issuer="Cisco"
+                data-cert-img="assets/cert-cisco-ai.svg"
+              >
+                View Certificate
+              </button>
+            </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <div class="cert-thumb-wrap">
+              <img src="assets/cert-cisco-networking.svg" alt="Cisco Networking Basics certificate preview" class="cert-thumb" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Cisco</span>
+              <h3 class="cert-title">Networking Basics</h3>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm view-cert-btn"
+                data-cert-title="Networking Basics"
+                data-cert-issuer="Cisco"
+                data-cert-img="assets/cert-cisco-networking.svg"
+              >
+                View Certificate
+              </button>
+            </div>
+          </article>
+
+          <article class="card cert-card reveal">
+            <div class="cert-thumb-wrap">
+              <img src="assets/cert-spoken-cpp.svg" alt="Spoken Tutorial Advanced C++ Training certificate preview" class="cert-thumb" loading="lazy" />
+            </div>
+            <div class="cert-body">
+              <span class="cert-issuer">Spoken Tutorial</span>
+              <h3 class="cert-title">Advanced C++ Training</h3>
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm view-cert-btn"
+                data-cert-title="Advanced C++ Training"
+                data-cert-issuer="Spoken Tutorial"
+                data-cert-img="assets/cert-spoken-cpp.svg"
+              >
+                View Certificate
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ACHIEVEMENTS SECTION -->
+    <section id="achievements" class="section section-alt" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Verified Milestones</p>
+          <h2 id="achievements-heading" class="section-title">Achievements</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="card achievement-card reveal">
+            <span class="achievement-metric">7.68</span>
+            <h3 class="achievement-title">Academic Standing</h3>
+            <p class="achievement-desc">
+              Maintaining a 7.68 CGPA in B.Tech Computer Science and Business Systems (2024–2028) at Sri Sairam Engineering College, Chennai.
+            </p>
+          </article>
+
+          <article class="card achievement-card reveal">
+            <span class="achievement-metric">01</span>
+            <h3 class="achievement-title">Internship Completion Certificate</h3>
+            <p class="achievement-desc">
+              Completed a Software Development Internship at Agaram InfoTech Pvt. Ltd., Chennai (June 1 – June 15, 2026) and delivered all assigned tasks on time.
+            </p>
+          </article>
+
+          <article class="card achievement-card reveal">
+            <span class="achievement-metric">05</span>
+            <h3 class="achievement-title">Verified Technical Certifications</h3>
+            <p class="achievement-desc">
+              Earned technical certifications from NPTEL, Cisco, and Spoken Tutorial covering Python, IoT, Modern AI, Networking Basics, and Advanced C++.
+            </p>
+          </article>
+
+          <article class="card achievement-card reveal">
+            <span class="achievement-metric">01</span>
+            <h3 class="achievement-title">Mistro Platform Milestone</h3>
+            <p class="achievement-desc">
+              Designed and engineered the frontend and UI/UX architecture of Mistro — Smart Home Service Platform using HTML, CSS, JavaScript, and Canva.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 id="contact-heading" class="section-title">Contact</h2>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info-col">
+            <div class="card contact-item-card reveal">
+              <a href="mailto:k44316021@gmail.com" class="contact-item-link">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                    <path d="m4 7 8 6 8-6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-item-label">Email</span>
+                  <strong class="contact-item-value">k44316021@gmail.com</strong>
+                </div>
+              </a>
+              <button type="button" class="copy-btn" data-copy="k44316021@gmail.com" aria-label="Copy email address">Copy</button>
+            </div>
+
+            <div class="card contact-item-card reveal">
+              <a href="tel:+916382631770" class="contact-item-link">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-item-label">Phone</span>
+                  <strong class="contact-item-value">+91 6382631770</strong>
+                </div>
+              </a>
+              <button type="button" class="copy-btn" data-copy="+91 6382631770" aria-label="Copy phone number">Copy</button>
+            </div>
+
+            <a
+              href="https://www.linkedin.com/in/kishore-kumar-s-835213330"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card contact-item-card contact-item-card--link reveal"
+            >
+              <span class="contact-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14Zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75ZM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68Zm1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+                </svg>
+              </span>
+              <div class="contact-item-meta">
+                <span class="contact-item-label">LinkedIn</span>
+                <strong class="contact-item-value">linkedin.com/in/kishore-kumar-s-835213330</strong>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              href="#github-profile"
+              id="contact-github-link"
+              class="card contact-item-card contact-item-card--link reveal"
+            >
+              <span class="contact-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.64-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.84c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                </svg>
+              </span>
+              <div class="contact-item-meta">
+                <span class="contact-item-label">GitHub</span>
+                <strong class="contact-item-value" id="contact-github-value">Configure GitHub URL in script.js</strong>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <div class="card contact-item-card reveal">
+              <div class="contact-item-link">
+                <span class="contact-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 21s7-5.37 7-11a7 7 0 1 0-14 0c0 5.63 7 11 7 11Z" />
+                    <circle cx="12" cy="10" r="2.5" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact-item-label">Location</span>
+                  <strong class="contact-item-value">Thiruvannamalai, Tamil Nadu, India</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="card contact-form reveal" novalidate>
+            <div class="form-head">
+              <span class="card-tag">DIRECT MESSAGE</span>
+              <h3 class="form-title">Send a Message</h3>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="contact-name" class="field-label">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="field-input"
+                  placeholder="Your full name"
+                  required
+                  minlength="2"
+                  autocomplete="name"
+                />
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label for="contact-email" class="field-label">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="field-input"
+                  placeholder="you@example.com"
+                  required
+                  autocomplete="email"
+                />
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contact-subject" class="field-label">Subject</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                class="field-input"
+                placeholder="Opportunity, collaboration, or inquiry"
+                required
+                minlength="3"
+              />
+              <span class="field-error" id="error-subject" role="alert"></span>
+            </div>
+
+            <div class="field">
+              <label for="contact-message" class="field-label">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                class="field-input field-textarea"
+                placeholder="Write your message..."
+                required
+                minlength="10"
+              ></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <span>Send Message</span>
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo">KISHORE<span class="nav-logo-dot">.K</span></span>
+        <span class="footer-note">Aspiring Full Stack Developer · UI/UX Designer</span>
+      </div>
+      <p class="footer-copy">Built with HTML5, CSS3 &amp; Vanilla JavaScript</p>
+      <a href="#home" class="footer-top">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Reusable Preview Modal (Certificates / Mistro Demo / Link Config) -->
+  <div id="portfolio-modal" class="portfolio-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="card-tag" id="modal-kicker">PREVIEW</span>
+          <h3 id="modal-title" class="modal-title">Preview</h3>
+        </div>
+        <button type="button" id="modal-close-btn" class="icon-btn" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Banner -->
+  <div id="toast-banner" class="toast-banner" role="status" aria-live="polite" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
